@@ -1,0 +1,28 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-Ilib/glad/include",
+      "-o",
+      "out/exec",
+      "src/main.c"
+    ],
+    "directory": "/home/jonah/projects/renderer",
+    "file": "/home/jonah/projects/renderer/src/main.c",
+    "output": "/home/jonah/projects/renderer/out/exec"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-Ilib/glad/include",
+      "-o",
+      "out/exec",
+      "lib/glad/src/glad.c"
+    ],
+    "directory": "/home/jonah/projects/renderer",
+    "file": "/home/jonah/projects/renderer/lib/glad/src/glad.c",
+    "output": "/home/jonah/projects/renderer/out/exec"
+  }
+]
